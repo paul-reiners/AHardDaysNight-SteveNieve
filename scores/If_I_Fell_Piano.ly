@@ -2,7 +2,23 @@
 \header {
   title = "If I Fell"
   subtitle = "Piano part inspired by Steve Nieve"
+  composer = "Lennon-McCartney"
   tagline = ##f
+}
+
+\markup {
+  \column {
+    \vspace #1
+
+      \wordwrap-string "
+        Inspired by the lyrical side of Steve Nieve’s playing with Elvis Costello, the piano adds a spare countermelody around the vocal duet. In the B sections, it holds a G while the upper note falls from B to B-flat, bringing out the song’s shift from major to minor.  
+
+        This song was the hardest to write a keyboard part for as
+        the Beatles recording is already perfect.  It's been a favorite of mine since I was 16 or so.
+      "
+
+      \vspace #1
+    }
 }
 
 \paper {
