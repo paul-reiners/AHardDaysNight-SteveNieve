@@ -3,6 +3,7 @@
 \header {
   title = "Can't Buy Me Love"
   subtitle = "Keyboard parts inspired by Steve Nieve"
+  composer = "McCartney-Lennon"
 }
 
 \markup {
