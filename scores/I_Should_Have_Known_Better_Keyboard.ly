@@ -2,7 +2,20 @@
 \header {
   title = "I Should Have Known Better"
   subtitle = "Keyboard part inspired by Steve Nieve"
+  composer = "Lennon-McCartney"
   tagline = ##f
+}
+
+\markup {
+  \column {
+    \vspace #1
+
+      \wordwrap-string "
+        Steve Nieve’s rhythmic organ playing with Elvis Costello and the Attractions inspired this keyboard part. I use short chord stabs and introduce a repeating melodic motif during the guitar solo.
+      "
+
+      \vspace #1
+    }
 }
 
 \paper { #(set-paper-size "letter") }
