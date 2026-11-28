@@ -3,6 +3,7 @@
   title = "If I Fell"
   subtitle = "Piano part inspired by Steve Nieve"
   composer = "Lennon-McCartney"
+  arranger = "Piano arrangement: Paul Reiners"
   tagline = ##f
 }
 

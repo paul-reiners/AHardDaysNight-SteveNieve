@@ -1,8 +1,9 @@
 \version "2.24.0"
 \header {
   title = "I Should Have Known Better"
-  subtitle = "Keyboard part inspired by Steve Nieve"
+  subtitle = "Organ part inspired by Steve Nieve"
   composer = "Lennon-McCartney"
+  arranger = "Organ arrangement: Paul Reiners"
   tagline = ##f
 }
 
@@ -11,7 +12,7 @@
     \vspace #1
 
       \wordwrap-string "
-        Steve Nieve’s rhythmic organ playing with Elvis Costello and the Attractions inspired this keyboard part. I use short chord stabs and introduce a repeating melodic motif during the guitar solo.
+        Steve Nieve’s rhythmic organ playing with Elvis Costello and the Attractions inspired this organ part. I use short chord stabs and introduce a repeating melodic motif during the guitar solo.
       "
 
       \vspace #1

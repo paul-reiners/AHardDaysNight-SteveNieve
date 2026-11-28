@@ -4,6 +4,7 @@
   title = "Can't Buy Me Love"
   subtitle = "Keyboard parts inspired by Steve Nieve"
   composer = "McCartney-Lennon"
+  arranger = "Keyboard arrangement: Paul Reiners"
 }
 
 \markup {
